@@ -1,5 +1,0 @@
-# What `gcloud run deploy --source web-app` uploads to Cloud Build. Mirrors .dockerignore.
-node_modules
-dist
-*.log
-.env.local
